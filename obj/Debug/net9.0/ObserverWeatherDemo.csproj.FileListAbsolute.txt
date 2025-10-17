@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\ObserverWeatherDemo\ObserverWeatherDemo\bin\Debug\net9.0\ObserverWeatherDemo.exe
+C:\Users\user\Desktop\ObserverWeatherDemo\ObserverWeatherDemo\bin\Debug\net9.0\ObserverWeatherDemo.deps.json
+C:\Users\user\Desktop\ObserverWeatherDemo\ObserverWeatherDemo\bin\Debug\net9.0\ObserverWeatherDemo.runtimeconfig.json
+C:\Users\user\Desktop\ObserverWeatherDemo\ObserverWeatherDemo\bin\Debug\net9.0\ObserverWeatherDemo.dll
+C:\Users\user\Desktop\ObserverWeatherDemo\ObserverWeatherDemo\bin\Debug\net9.0\ObserverWeatherDemo.pdb
+C:\Users\user\Desktop\ObserverWeatherDemo\ObserverWeatherDemo\obj\Debug\net9.0\ObserverWeatherDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\ObserverWeatherDemo\ObserverWeatherDemo\obj\Debug\net9.0\ObserverWeatherDemo.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\ObserverWeatherDemo\ObserverWeatherDemo\obj\Debug\net9.0\ObserverWeatherDemo.AssemblyInfo.cs
+C:\Users\user\Desktop\ObserverWeatherDemo\ObserverWeatherDemo\obj\Debug\net9.0\ObserverWeatherDemo.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\ObserverWeatherDemo\ObserverWeatherDemo\obj\Debug\net9.0\ObserverWeatherDemo.dll
+C:\Users\user\Desktop\ObserverWeatherDemo\ObserverWeatherDemo\obj\Debug\net9.0\refint\ObserverWeatherDemo.dll
+C:\Users\user\Desktop\ObserverWeatherDemo\ObserverWeatherDemo\obj\Debug\net9.0\ObserverWeatherDemo.pdb
+C:\Users\user\Desktop\ObserverWeatherDemo\ObserverWeatherDemo\obj\Debug\net9.0\ObserverWeatherDemo.genruntimeconfig.cache
+C:\Users\user\Desktop\ObserverWeatherDemo\ObserverWeatherDemo\obj\Debug\net9.0\ref\ObserverWeatherDemo.dll
